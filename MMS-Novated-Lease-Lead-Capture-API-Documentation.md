@@ -2,7 +2,7 @@
 
 This API streamlines the submission of Novated Lease Leads directly into MMS's Dynamic 365 CRM, facilitating seamless integration for partners like car manufacturers and dealerships.
 
-# Common Use Cases:
+# Common Use Cases
 * **Form**: Commonly used when potential customer is interested to get a quote for a novated lease and deployed via form on a website/mobile app for an end user.
 
 
