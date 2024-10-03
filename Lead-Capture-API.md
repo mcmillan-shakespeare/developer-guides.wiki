@@ -14,7 +14,7 @@ This API is used to register the details of customers that are interested in a N
 
 # Detailed API Reference 
 
-https://api-dev-portal.grs.mmsg.com.au/api-details#api=Novated-Lease-Lead-Version-1
+[https://api-dev-portal.grs.mmsg.com.au/api-details#api=Novated-Lease-Lead-Version-1&operation=post-createnovatedleaselead](https://api-dev-portal.grs.mmsg.com.au/api-details#api=Novated-Lease-Lead-Version-1&operation=post-createnovatedleaselead)
 
 # Request Parameters
 |Parameter|Type|Description|Required|Validation|Sample Value|
