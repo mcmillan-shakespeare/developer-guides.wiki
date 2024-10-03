@@ -22,8 +22,6 @@ This API empowers your customers to:
 
 * **Third-Party Platforms**: Integration with automotive marketplaces or comparison platforms to provide a comprehensive lease calculator experience. 
 
-![Calculator Screen 1](https://author-p136205-e1398547.adobeaemcloud.com/linkshare.html?sh=7bbddbea_d828_45d3_a879_ffafe30bfc20.d4h5xnd3kT_h96L2UFS-_Tl1h16eG3cvheAbIiUQA8g)
-
 
 # Authentication
 
