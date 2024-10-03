@@ -26,8 +26,8 @@ This API empowers your customers to:
 
 ![](https://www.oly.com.au/media_16ca895305fcfcaa4d856e71fd210790f67eeef38.png?width=275&format=webply&optimize=medium)
 ![](https://www.oly.com.au/media_18c530e75193a00c181c757d749af91c5c3b21eb0.png?width=275&format=webply&optimize=medium)
-![Calculator Screen 1](https://www.oly.com.au/media_153eaba886f08318f9b0e7c0166f866b560f9562b.png?width=275&format=webply&optimize=medium)
 ![](https://www.oly.com.au/media_19db9c917b66aaec550df1e9ea36fc3681dcb1497.png?width=275&format=webply&optimize=medium)
+![](https://www.oly.com.au/media_153eaba886f08318f9b0e7c0166f866b560f9562b.png?width=275&format=webply&optimize=medium)
 
 # Authentication
 
