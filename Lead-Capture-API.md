@@ -9,8 +9,25 @@ This API is used to register the details of customers that are interested in a N
 
 # Authentication
 
-* **Bearer Token**: Generated using the client credential flow with `client-id`, `client-secret`, `resource`, `scope`, and `audience`. Include in the Authorization header as `Bearer <token>`.
-* **Subscription Key**: Will be provided by MMS. Include in the `OCP-Apim-Subscription-Key` header.
+This API utilizes Bearer Token authentication to secure access. A bearer token is a unique identifier that is passed in the Authorization header of each API request. 
+
+ 
+
+**How to Obtain a Bearer Token**: 
+
+ 
+
+**Contact Support**: Potential tenants should contact our support team to request a subscription key. 
+
+**Provide Information**: Provide necessary information such as company name, contact details, and intended use of the API. 
+
+**Technical Review**: Our team will review the request and conduct any necessary checks. 
+
+**Generate Subscription Key**: Upon approval, a unique subscription key will be generated and securely shared with the tenant. 
+
+Please note that to enhance security, we implement IP address whitelisting. This ensures that only authorized IP addresses can access the API. When requesting a subscription key, please provide the IP addresses that will be used to access the API. Our team will configure the API to allow access only from the specified IP addresses. 
+
+_**Note**: If you need to update the whitelisted IP addresses, please contact our support team._
 
 # Detailed API Reference 
 
