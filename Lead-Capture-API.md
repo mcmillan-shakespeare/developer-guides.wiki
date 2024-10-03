@@ -1,18 +1,20 @@
 # Purpose
 
-This API streamlines the submission of Novated Lease Leads directly into MMS's Dynamic 365 CRM, facilitating seamless integration for partners like car manufacturers and dealerships.
+This API is used to register the details of customers that are interested in a Novated Lease provided by Oly, Maxxia or Remserv. 
 
-# Common Use Cases
-* **Form**: Commonly used when potential customer is interested to get a quote for a novated lease and deployed via form on a website/mobile app for an end user.
+# Use
+* **Customer Details Form**: Integrate this API with your relevant website/mobile app UI that captures customer details for an interested customer.
 
 
 
 # Authentication
 
 * **Bearer Token**: Generated using the client credential flow with `client-id`, `client-secret`, `resource`, `scope`, and `audience`. Include in the Authorization header as `Bearer <token>`.
-* **Subscription Key**: Provided by MMS. Include in the `OCP-Apim-Subscription-Key` header.
-# Endpoint
-`POST /CreateNovatedLeaseLead`
+* **Subscription Key**: Will be provided by MMS. Include in the `OCP-Apim-Subscription-Key` header.
+
+# Detailed API Reference 
+
+https://api-dev-portal.grs.mmsg.com.au/api-details#api=Novated-Lease-Lead-Version-1
 
 # Request Parameters
 |Parameter|Type|Description|Required|Validation|Sample Value|
