@@ -6,9 +6,9 @@ This portal provides a comprehensive overview of our integration capability that
 # API Reference Guides
 
 ## Novated Lease Opportunities
-[Lead Capture API](https://github.com/mcmillan-shakespeare/developer-guides/wiki/MMS-Novated-Lease-Lead-Capture-API-Documentation)
+[Lead Capture API](https://github.com/mcmillan-shakespeare/developer-guides/wiki/Lead-Capture-API)
 
-[Lease Calculator API](https://github.com/mcmillan-shakespeare/developer-guides/wiki/MMS-Novated-Lease-Calculator-API-Documentation)
+[Lease Calculator API](https://github.com/mcmillan-shakespeare/developer-guides/wiki/Lease-Calculator-API)
 
 # Who are we?
 
