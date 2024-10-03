@@ -1,21 +1,51 @@
-# Purpose
+# Business Context
 
 
-The MMS Novated Lease Calculator API empowers car manufacturers and dealerships (partners) to seamlessly integrate a novated lease calculator into their platforms. This enables potential customers to gain a clear understanding of the financial benefits and potential savings associated with acquiring a car through a novated lease.
+The Novated Lease Calculator API is designed to facilitate the integration of a novated lease calculator into automotive platforms, enabling car manufacturers and dealerships (partners) to offer their customers a valuable tool for understanding the financial implications of novated leasing. 
+
+The Novated Lease Calculator API is a powerful tool designed to enhance the customer experience for car manufacturers and dealerships. By seamlessly integrating this API into your platform, you can provide potential customers with a valuable resource for understanding the financial benefits and potential savings associated with acquiring a car through a novated lease. 
+
+This API empowers your customers to: 
+
+* **Make informed decisions**: Gain a clear understanding of lease payments, tax benefits, and overall savings. 
+
+* **Explore different vehicle options**: Compare lease costs across various models and configurations. 
+
+* **Personalize their lease**: Tailor lease terms to their specific needs and budget. 
 
 # Common Use Cases
-* **Integrated awareness**: Display potential savings and costs on car listings pages by passing to the API vehicle price and pre-defined customer salary, lease term and kilometers per annum
-* **Calculator widget**: Create interactive calculator where customers can input their own variables such as selecting a specific car, variant, salary, lease term and kilometers per annum in order to get more accurate understanding of Novated Lease based on their own personal details.
+* **Car Manufacturer Websites**: Integration into official car manufacturer websites to provide potential customers with a convenient way to estimate lease payments and savings. 
+
+* **Dealership Websites**: Integration into dealership websites to attract and engage customers with a personalized lease calculator. 
+
+* **Mobile Applications**: Integration into mobile apps for car manufacturers or dealerships to offer on-the-go lease calculations. 
+
+* **Third-Party Platforms**: Integration with automotive marketplaces or comparison platforms to provide a comprehensive lease calculator experience. 
 
 
 
 
 # Authentication
 
-* **Bearer Token**: Generated using the client credential flow with `client-id`, `client-secret`, `resource`, `scope`, and `audience`. Include in the Authorization header as `Bearer <token>`.
-* **Subscription Key**: Provided by MMS. Include in the `OCP-Apim-Subscription-Key` header.
-# Endpoint
-`POST /calculator/calculate`
+This API utilizes Bearer Token authentication to secure access. A bearer token is a unique identifier that is passed in the Authorization header of each API request. 
+
+ 
+
+**How to Obtain a Bearer Token**: 
+
+ 
+
+**Contact Support**: Potential tenants should contact our support team to request a subscription key. 
+
+**Provide Information**: Provide necessary information such as company name, contact details, and intended use of the API. 
+
+**Technical Review**: Our team will review the request and conduct any necessary checks. 
+
+**Generate Subscription Key**: Upon approval, a unique subscription key will be generated and securely shared with the tenant. 
+
+Please note that to enhance security, we implement IP address whitelisting. This ensures that only authorized IP addresses can access the API. When requesting a subscription key, please provide the IP addresses that will be used to access the API. Our team will configure the API to allow access only from the specified IP addresses. 
+
+_Note: If you need to update the whitelisted IP addresses, please contact our support team. _
 
 # Request Parameters
 |Parameter|Type|Description|Required|Validation|Sample Value|
