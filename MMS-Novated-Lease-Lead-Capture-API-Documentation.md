@@ -12,7 +12,7 @@ This API streamlines the submission of Novated Lease Leads directly into MMS's D
 * **Bearer Token**: Generated using the client credential flow with `client-id`, `client-secret`, `resource`, `scope`, and `audience`. Include in the Authorization header as `Bearer <token>`.
 * **Subscription Key**: Provided by MMS. Include in the `OCP-Apim-Subscription-Key` header.
 # Endpoint
-`POST /leads`
+`POST /CreateNovatedLeaseLead`
 
 # Request Parameters
 |Parameter|Type|Description|Required|Validation|Sample Value|
