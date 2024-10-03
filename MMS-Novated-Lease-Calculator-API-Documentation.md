@@ -45,7 +45,7 @@ This API utilizes Bearer Token authentication to secure access. A bearer token i
 
 Please note that to enhance security, we implement IP address whitelisting. This ensures that only authorized IP addresses can access the API. When requesting a subscription key, please provide the IP addresses that will be used to access the API. Our team will configure the API to allow access only from the specified IP addresses. 
 
-_Note: If you need to update the whitelisted IP addresses, please contact our support team. _
+_Note: If you need to update the whitelisted IP addresses, please contact our support team._
 
 # Request Parameters
 |Parameter|Type|Description|Required|Validation|Sample Value|
