@@ -1,8 +1,8 @@
-# Purpose
+# Business Context
 
 This API is used to register the details of customers that are interested in a Novated Lease provided by Oly, Maxxia or Remserv. 
 
-# Use
+# Common Use Cases
 * **Customer Details Form**: Integrate this API with your relevant website/mobile app UI that captures customer details for an interested customer.
 
 
