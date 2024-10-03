@@ -6,7 +6,7 @@ This API is used to register the details of customers that are interested in a N
 * **Customer Details Form**: Integrate this API with your relevant website/mobile app UI that captures customer details for an interested customer.
 
 # Example UI
-![](https://www.oly.com.au/media_18c530e75193a00c181c757d749af91c5c3b21eb0.png?width=600&format=webply&optimize=medium)
+![](https://www.oly.com.au/media_18c530e75193a00c181c757d749af91c5c3b21eb0.png?width=1000&format=webply&optimize=medium)
 
 # Authentication
 
