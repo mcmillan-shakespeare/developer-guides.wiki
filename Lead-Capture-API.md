@@ -17,13 +17,13 @@ This API utilizes Bearer Token authentication to secure access. A bearer token i
 
  
 
-**Contact Support**: Potential tenants should contact our support team to request a subscription key. 
+* **Contact Support**: Potential tenants should contact our support team to request a subscription key. 
 
-**Provide Information**: Provide necessary information such as company name, contact details, and intended use of the API. 
+* **Provide Information**: Provide necessary information such as company name, contact details, and intended use of the API. 
 
-**Technical Review**: Our team will review the request and conduct any necessary checks. 
+* **Technical Review**: Our team will review the request and conduct any necessary checks. 
 
-**Generate Subscription Key**: Upon approval, a unique subscription key will be generated and securely shared with the tenant. 
+* **Generate Subscription Key**: Upon approval, a unique subscription key will be generated and securely shared with the tenant. 
 
 Please note that to enhance security, we implement IP address whitelisting. This ensures that only authorized IP addresses can access the API. When requesting a subscription key, please provide the IP addresses that will be used to access the API. Our team will configure the API to allow access only from the specified IP addresses. 
 
