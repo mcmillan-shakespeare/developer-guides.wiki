@@ -28,38 +28,6 @@ This API streamlines the submission of Novated Lease Leads directly into MMS's D
 |comments|String|Additional comments or notes|No|-|"Interested in novated lease options"|
 
 
-# Sample Request
-`{`
-
-  `"firstName": "Test",`
-
-  `"lastName": "LN",`
-
-  `"email": "LN@gmail.com",`
-
-  `"mobileNumber": "0400000000",`
-
-  `"employerName": "MMS",`
-
-  `"state": "VIC",`
-
-  `"salary": 200000,`
-
-  `"vehicleModel": "Hyundai I20",`
-
-  `"comments": "Looking for NL"`
-
-`}`
-
-
-# Sample Success Response (200 OK)
-
-`{`
-
-  `"hasCreatedLead": true`
-
-`}`
-
 
 # Error Responses
 * **400 Bad Request**: Request format is incorrect.
