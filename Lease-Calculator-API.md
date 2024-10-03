@@ -22,6 +22,9 @@ This API empowers your customers to:
 
 * **Third-Party Platforms**: Integration with automotive marketplaces or comparison platforms to provide a comprehensive lease calculator experience. 
 
+# Example UI
+![Calculator Screen 1](https://www.oly.com.au/media_153eaba886f08318f9b0e7c0166f866b560f9562b.png?width=2000&format=webply&optimize=medium)
+
 
 # Authentication
 
