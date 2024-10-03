@@ -32,7 +32,7 @@ _**Note**: If you need to update the whitelisted IP addresses, please contact ou
 
 # Detailed API Reference 
 
-[https://api-dev-portal.grs.mmsg.com.au/api-details#api=Novated-Lease-Lead-Version-1&operation=post-createnovatedleaselead](https://api-dev-portal.grs.mmsg.com.au/api-details#api=Novated-Lease-Lead-Version-1&operation=post-createnovatedleaselead)
+[https://api-dev-portal.grs.mmsg.com.au/api-details#api=Novated-Lease-Lead-Version-1&operation=post-leadcapture](https://api-dev-portal.grs.mmsg.com.au/api-details#api=Novated-Lease-Lead-Version-1&operation=post-leadcapture)
 
 # Request Parameters
 |Parameter|Type|Description|Required|Validation|Sample Value|
