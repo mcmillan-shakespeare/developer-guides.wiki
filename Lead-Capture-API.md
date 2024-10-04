@@ -5,17 +5,12 @@ This API is used to register the details of customers that are interested in a N
 # Common Use Cases
 * **Customer Details Form**: Integrate this API with your relevant website/mobile app UI that captures customer details for an interested customer.
 
-# Example UI
-![](https://www.oly.com.au/media_18c530e75193a00c181c757d749af91c5c3b21eb0.png?width=1000&format=webply&optimize=medium)
-
 # Authentication
 
 This API utilizes Bearer Token authentication to secure access. A bearer token is a unique identifier that is passed in the Authorization header of each API request. 
 
  
-
 **How to Obtain a Bearer Token**: 
-
  
 
 * **Contact Support**: Potential tenants should contact our support team to request a subscription key. 
@@ -58,6 +53,10 @@ _**Note**: If you need to update the whitelisted IP addresses, please contact ou
 # Developer Support
 * **Error Handling**: Clear error messages and HTTP status codes will be provided to assist in troubleshooting.
 * **Rate Limiting**: API usage may be subject to rate limits. Contact MMS support for details or to request adjustments.
+
+
+# Example UI
+![](https://www.oly.com.au/media_18c530e75193a00c181c757d749af91c5c3b21eb0.png?width=1000&format=webply&optimize=medium)
 
 
 # Additional Notes
