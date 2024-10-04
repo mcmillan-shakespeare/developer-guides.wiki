@@ -33,7 +33,7 @@ This API utilizes Bearer Token authentication to secure access. A bearer token i
 |lastName|String|Last name of the lead|Yes|No special characters or numeric data|"Doe"|
 |email|String|Email address of the lead|Yes|Valid email format|"john.doe@example.com"|
 |mobileNumber|String|Mobile number of the lead|Yes|Australian standard format|"0412345678"|
-|employerName|String|Employer name of the lead|Yes|-|"ACME Corporation"|
+|employerName|String|Employer name of the lead|No|-|"ACME Corporation"|
 |state|String|State of residence of the lead|Yes|-|"VIC"|
 |salary|Integer|Annual salary of the lead|Yes|Greater than 0 and minimum $20,000|50000|
 |vehicleModel|String|Vehicle model of interest|No|-|"Toyota Camry"|
