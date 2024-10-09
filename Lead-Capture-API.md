@@ -36,7 +36,8 @@ This API utilizes Bearer Token authentication to secure access. A bearer token i
 |employerName|String|Employer name of the lead|No|-|"ACME Corporation"|
 |state|String|State of residence of the lead|Yes|-|"VIC"|
 |salary|Integer|Annual salary of the lead|Yes|Greater than 0 and minimum $20,000|50000|
-|vehicleModel|String|Vehicle model of interest|No|-|"Toyota Camry"|
+|vehicleMake|String|Vehicle make of interest|No|-|"Toyota"|
+|vehicleModel|String|Vehicle model of interest|No|-|"Camry"|
 |comments|String|Additional comments or notes|No|-|"Interested in novated lease options"|
 
 
