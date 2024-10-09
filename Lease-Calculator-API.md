@@ -47,15 +47,35 @@ This API utilizes Bearer Token authentication to secure access. A bearer token i
 
 * **Generate Subscription Key**: Upon approval, a unique subscription key will be generated and securely shared with the tenant. 
 
+
+The API will have the following endpoints:
+
+* POST /calculator/calculatePresumptiveEstimate
+
 # Request Parameters
 |Parameter|Type|Description|Required|Validation|Sample Value|
 |---------|----|-----------|--------|----------|------------|
+|List<EstimateInput>|Complex|List of EstimateInput to allow bulk estimates|At least one instance|List not empty. Every specified item needs to be a valid instance||
+
+
+# EstimateInput
+|Parameter|Type|Description|Required|Validation|Sample Value|
+|---------|----|-----------|--------|----------|------------|
+|vehicleValue|Integer|The value of the vehicle. If not provided, it will be calculated internally by MMS using vehicle variant and vehicle model parameters |Yes|Must be between $10,000 and $250,000|“20000”|
+|fuelType|Enum|The fuel tpye of the vehicle. |Yes|Must be one of these values: EV, ICE, Hybrid |EV|
+
+For this endpoint the API will make some assumptions for other inputs required to obtain a Novated Leasing estimates. These values are 5 years for lease term, $90,000 for Annual Salary and 50000 Kms per annum.
+
+* POST /calculator/calculateSpecificEstimate
+
+|Parameter|Type|Description|Required|Validation|Sample Value|
+|---------|----|-----------|--------|----------|------------|
+|NVIC|string|The Glass's guide unique identifier.|Yes| Must be a valid NVIC|"10000"|
 |vehicleValue|Integer|The value of the vehicle. If not provided, it will be calculated internally by MMS using vehicle variant and vehicle model parameters |Yes|Must be between $10,000 and $250,000|“20000”|
 |kmsPerAnnum|Integer|The estimated kilometres driven per year.|Yes|Must be greater than 0|"10000"|
 |leaseTermInMonths|Integer|The duration of the lease in months.|Yes|Must be greater than 0|"60"|
 |annualSalary|Integer|The annual salary of the potential customer.|Yes|Must be between $20,000 and $300,000|"100000"|
-|vehicleVariant|String|The specific variant of the vehicle. |Yes|Cannot be empty|"N TTR BC3"|
-|vehicleModel|String|The model of the vehicle. |Yes|Cannot be empty|"I20"|
+
 
 
 
