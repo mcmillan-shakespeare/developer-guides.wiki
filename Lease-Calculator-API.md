@@ -64,7 +64,7 @@ The API will have the following endpoints:
 |vehicleValue|Integer|The value of the vehicle. If not provided, it will be calculated internally by MMS using vehicle variant and vehicle model parameters |Yes|Must be between $10,000 and $250,000|“20000”|
 |fuelType|Enum|The fuel tpye of the vehicle. |Yes|Must be one of these values: EV, ICE, Hybrid |EV|
 
-For this endpoint the API will make some assumptions for other inputs required to obtain a Novated Leasing estimates. These values are 5 years for lease term, $90,000 for Annual Salary and 50000 Kms per annum.
+For this endpoint the API will make some assumptions for other inputs required to obtain a Novated Leasing estimates. These values are 5 years for lease term, $90,000 for Annual Salary and 15000 Kms per annum.
 
 # POST /calculator/calculateSpecificEstimate
 
