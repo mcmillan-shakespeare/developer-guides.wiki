@@ -50,15 +50,15 @@ This API utilizes Bearer Token authentication to secure access. A bearer token i
 
 The API will have the following endpoints:
 
-* POST /calculator/calculatePresumptiveEstimate
+# POST /calculator/calculatePresumptiveEstimate
 
-# Request Parameters
+##  Request Parameters
 |Parameter|Type|Description|Required|Validation|Sample Value|
 |---------|----|-----------|--------|----------|------------|
-|List<EstimateInput>|Complex|List of EstimateInput to allow bulk estimates|At least one instance|List not empty. Every specified item needs to be a valid instance||
+|List of EstimateInput|Complex|List of EstimateInput to allow bulk estimates|At least one instance|List not empty. Every specified item needs to be a valid instance||
 
 
-# EstimateInput
+## EstimateInput
 |Parameter|Type|Description|Required|Validation|Sample Value|
 |---------|----|-----------|--------|----------|------------|
 |vehicleValue|Integer|The value of the vehicle. If not provided, it will be calculated internally by MMS using vehicle variant and vehicle model parameters |Yes|Must be between $10,000 and $250,000|“20000”|
@@ -66,7 +66,9 @@ The API will have the following endpoints:
 
 For this endpoint the API will make some assumptions for other inputs required to obtain a Novated Leasing estimates. These values are 5 years for lease term, $90,000 for Annual Salary and 50000 Kms per annum.
 
-* POST /calculator/calculateSpecificEstimate
+# POST /calculator/calculateSpecificEstimate
+
+##  Request Parameters
 
 |Parameter|Type|Description|Required|Validation|Sample Value|
 |---------|----|-----------|--------|----------|------------|
