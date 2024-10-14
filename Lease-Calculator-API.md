@@ -62,9 +62,10 @@ The API will have the following endpoints:
 |Parameter|Type|Description|Required|Validation|Sample Value|
 |---------|----|-----------|--------|----------|------------|
 |vehicleValue|Integer|The value of the vehicle. If not provided, it will be calculated internally by MMS using vehicle variant and vehicle model parameters |Yes|Must be between $10,000 and $250,000|“20000”|
-|fuelType|Enum|The fuel tpye of the vehicle. |Yes|Must be one of these values: EV, ICE, Hybrid |EV|
-
-For this endpoint the API will make some assumptions for other inputs required to obtain a Novated Leasing estimates. These values are 5 years for lease term, $90,000 for Annual Salary and 15000 Kms per annum.
+|fuelType|Enum|The fuel type of the vehicle. |Yes|Must be one of these values: Standard ICE, Luxury ICE, Standard Electric, Luxury Electric
+|kmsPerAnnum|Integer|The estimated kilometres driven per year.|No|If supplied, must be greater than 0, if not supplied defaults to 15000|"10000"|
+|leaseTermInMonths|Integer|The duration of the lease in months.|No|If supplied, must be greater than 0, if not supplied defaults to 60 months|"60"|
+|annualSalary|Integer|The annual salary of the potential customer.|No|If supplied, must be between $20,000 and $300,000, if not supplied defaults to 90000|"100000"|
 
 # POST /calculator/calculateSpecificEstimate
 
