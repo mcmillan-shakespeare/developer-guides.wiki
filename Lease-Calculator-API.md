@@ -63,6 +63,7 @@ The API will have the following endpoints:
 |---------|----|-----------|--------|----------|------------|
 |vehicleValue|Integer|The value of the vehicle. If not provided, it will be calculated internally by MMS using vehicle variant and vehicle model parameters |Yes|Must be between $10,000 and $250,000|“20000”|
 |vehicleType|Enum|The fuel type of the vehicle. |Yes|Must be one of these values: Standard ICE, Luxury ICE, Standard Electric, Luxury Electric| Standard ICE
+|State|Enum|The state where vehicle is located. |No|If supplied, must be one of these values: ACT, NSW, NT, QLD, SA, TAS, VIC, WA, otherwise default value configured for partner| NSW
 |kmsPerAnnum|Integer|The estimated kilometres driven per year.|No|If supplied, must be greater than 0, if not supplied defaults to 15000|"10000"|
 |leaseTermInMonths|Integer|The duration of the lease in months.|No|If supplied, must be greater than 0, if not supplied defaults to 60 months|"60"|
 |annualSalary|Integer|The annual salary of the potential customer.|No|If supplied, must be between $20,000 and $300,000, if not supplied defaults to 90000|"100000"|
