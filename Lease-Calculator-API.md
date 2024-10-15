@@ -62,16 +62,17 @@ This Endpoint calculates the pricing, tax savings & various other outcomes for a
 
 It assumes the following:
 * Kms Driven per Annum = 15,000
-etc
+* Annual Salary = $90,000
+* Lease Term = 60 Months
 
 
-## REMOVE ONCE YAML UPDATED Request Parameters
+## Request Parameters
 |Parameter|Type|Description|Required|Validation|Sample Value|
 |---------|----|-----------|--------|----------|------------|
 |List of EstimateInput|Complex|List of EstimateInput to allow bulk estimates|At least one instance|List not empty. Every specified item needs to be a valid instance||
 
 
-## REMOVE ONCE YAML UPDATED EstimateInput
+## EstimateInput
 |Parameter|Type|Description|Required|Validation|Sample Value|
 |---------|----|-----------|--------|----------|------------|
 |vehicleValue|Integer|The value of the vehicle. If not provided, it will be calculated internally by MMS using vehicle variant and vehicle model parameters |Yes|Must be between $10,000 and $250,000|“20000”|
