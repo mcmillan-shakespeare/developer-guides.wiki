@@ -85,7 +85,7 @@ It assumes the following:
 https://api-dev-portal.grs.mmsg.com.au/api-details#api=Novated-Lease-Lead-Version-1&operation=post-leadcapture
 
 
-## REMOVE ONCE YAML UPDATEDRequest Parameters
+## Request Parameters
 
 |Parameter|Type|Description|Required|Validation|Sample Value|
 |---------|----|-----------|--------|----------|------------|
