@@ -93,5 +93,5 @@ Dev URL: https://api-dev-portal.grs.mmsg.com.au/api-details#api=Novated-Lease-Ca
 |kmsPerAnnum|Integer|The estimated kilometres driven per year.|Yes|Must be greater than 0|"10000"|
 |leaseTermInMonths|Integer|The duration of the lease in months.|Yes|Must be greater than 0|"60"|
 |annualSalary|Integer|The annual salary of the potential customer.|Yes|Must be between $20,000 and $300,000|"100000"|
-|State|Enum|The state where vehicle is located. |No|If supplied, must be one of these values: ACT, NSW, NT, QLD, SA, TAS, VIC, WA, otherwise default value configured for partner| NSW
+|state|Enum|The state where vehicle is located. |No|If supplied, must be one of these values: ACT, NSW, NT, QLD, SA, TAS, VIC, WA, otherwise default value configured for partner| NSW
 
