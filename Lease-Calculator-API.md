@@ -56,7 +56,7 @@ Put detail on the resulting values here, over and above the YAML.
 
 ## GET CalculatePresumptiveEstimate
 
-https://api-dev-portal.grs.mmsg.com.au/api-details#api=Novated-Lease-Lead-Version-1&operation=post-leadcapture
+Dev URL: https://api-dev-portal.grs.mmsg.com.au/api-details#api=Novated-Lease-Calculator-Version-1&operation=post-calculatepresumptiveestimate
 
 This Endpoint calculates the pricing, tax savings & various other outcomes for a Novated Lease for a given vehicle value. It is a highly presumptive endpoint to enable fast throughput and simplicity of use, designed for being displayed next to vehicle pricing.
 
@@ -82,8 +82,7 @@ It assumes the following:
 ## GET CalculateSpecificEstimate
 
 
-https://api-dev-portal.grs.mmsg.com.au/api-details#api=Novated-Lease-Lead-Version-1&operation=post-leadcapture
-
+Dev URL: https://api-dev-portal.grs.mmsg.com.au/api-details#api=Novated-Lease-Calculator-Version-1&operation=post-calculatespecificestimate
 
 ## Request Parameters
 
