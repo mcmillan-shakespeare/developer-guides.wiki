@@ -50,33 +50,13 @@ This API utilizes Bearer Token authentication to secure access. A bearer token i
 
 The below APIs are designed to return detailed results of Novated Lease pricing based on various input parameters & assumptions.
 
-## Novated Lease Calculation - Results Explained
-
-Put detail on the resulting values here, over and above the YAML.
-
 ## GET CalculatePresumptiveEstimate
 
 Dev URL: https://api-dev-portal.grs.mmsg.com.au/api-details#api=Novated-Lease-Calculator-Version-1&operation=post-calculatepresumptiveestimate
 
-This Endpoint calculates the pricing, tax savings & various other outcomes for a Novated Lease for a given vehicle value. It is a highly presumptive endpoint to enable fast throughput and simplicity of use, designed for being displayed next to vehicle pricing.
+This Endpoint calculates the pricing, tax savings & various other outcomes for a Novated Lease for a given vehicle value. It is a highly presumptive endpoint to enable fast throughput and simplicity of use, designed for showing pricing & savings inline next to vehicle listings.
 
-It assumes the following:
-* Kms Driven per Annum = 15,000
-* Annual Salary = $90,000
-* Lease Term = 60 Months
-
-
-## Request Parameters
-|Parameter|Type|Description|Required|Validation|Sample Value|
-|---------|----|-----------|--------|----------|------------|
-|List of EstimateInput|Complex|List of EstimateInput to allow bulk estimates|At least one instance|List not empty. Every specified item needs to be a valid instance||
-
-
-## EstimateInput
-|Parameter|Type|Description|Required|Validation|Sample Value|
-|---------|----|-----------|--------|----------|------------|
-|vehicleValue|Integer|The value of the vehicle. If not provided, it will be calculated internally by MMS using vehicle variant and vehicle model parameters |Yes|Must be between $10,000 and $250,000|“20000”|
-|vehicleType|Enum|The fuel type of the vehicle. |Yes|Must be one of these values: Standard ICE, Luxury ICE, Standard Electric, Luxury Electric| Standard ICE
+The endpoint makes assumptions for Kms Driven per Annum, Annual Salary & Lease Term that are specific to partner needs.
 
 
 ## GET CalculateSpecificEstimate
@@ -84,14 +64,7 @@ It assumes the following:
 
 Dev URL: https://api-dev-portal.grs.mmsg.com.au/api-details#api=Novated-Lease-Calculator-Version-1&operation=post-calculatespecificestimate
 
-## Request Parameters
 
-|Parameter|Type|Description|Required|Validation|Sample Value|
-|---------|----|-----------|--------|----------|------------|
-|NVIC|string|The Glass's guide unique identifier.|Yes| Must be a valid NVIC|"10000"|
-|vehicleValue|Integer|The value of the vehicle. If not provided, it will be calculated internally by MMS using vehicle variant and vehicle model parameters |Yes|Must be between $10,000 and $250,000|“20000”|
-|kmsPerAnnum|Integer|The estimated kilometres driven per year.|Yes|Must be greater than 0|"10000"|
-|leaseTermInMonths|Integer|The duration of the lease in months.|Yes|Must be greater than 0|"60"|
-|annualSalary|Integer|The annual salary of the potential customer.|Yes|Must be between $20,000 and $300,000|"100000"|
-|state|Enum|The state where vehicle is located. |No|If supplied, must be one of these values: ACT, NSW, NT, QLD, SA, TAS, VIC, WA, otherwise default value configured for partner| NSW
+This Endpoint calculates the pricing, tax savings & various other outcomes for a Novated Lease for a given vehicle (via NVIC). Various parameters are provided to allow for maximum input of values to the calculation. This endpoint designed to be used with a calculator UI.
+
 
