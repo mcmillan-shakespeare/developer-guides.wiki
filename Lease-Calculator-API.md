@@ -19,13 +19,6 @@ This API empowers your customers to:
 
 * **Third-Party Platforms**: Integration with automotive marketplaces or comparison platforms to provide a comprehensive lease calculator experience. 
 
-## Example UI
-
-![](https://www.oly.com.au/media_16ca895305fcfcaa4d856e71fd210790f67eeef38.png?width=275&format=webply&optimize=medium)
-![](https://www.oly.com.au/media_18c530e75193a00c181c757d749af91c5c3b21eb0.png?width=275&format=webply&optimize=medium)
-![](https://www.oly.com.au/media_19db9c917b66aaec550df1e9ea36fc3681dcb1497.png?width=275&format=webply&optimize=medium)
-![](https://www.oly.com.au/media_153eaba886f08318f9b0e7c0166f866b560f9562b.png?width=275&format=webply&optimize=medium)
-
 # Authentication
 
 This API utilizes Bearer Token authentication to secure access. A bearer token is a unique identifier that is passed in the Authorization header of each API request. 
@@ -48,23 +41,29 @@ This API utilizes Bearer Token authentication to secure access. A bearer token i
 
 # Endpoints
 
-The below APIs are designed to return detailed results of Novated Lease pricing based on various input parameters & assumptions.
+The below API endpoints are designed to return detailed results of Novated Lease pricing based on various input parameters & assumptions.
+Links will take you to our API Gateway where more detail of each endpoint is available, as well as allowing you to try and consume the APIs.
 
-## GET CalculatePresumptiveEstimate
+## CalculatePresumptiveEstimate
 
-Dev URL: https://api-dev-portal.grs.mmsg.com.au/api-details#api=Novated-Lease-Calculator-Version-1&operation=post-calculatepresumptiveestimate
+[GET CalculatePresumptiveEstimate](https://api-dev-portal.grs.mmsg.com.au/api-details#api=Novated-Lease-Calculator-Version-1&operation=post-calculatepresumptiveestimate)
 
 This Endpoint calculates the pricing, tax savings & various other outcomes for a Novated Lease for a given vehicle value. It is a highly presumptive endpoint to enable fast throughput and simplicity of use, designed for showing pricing & savings inline next to vehicle listings.
 
 The endpoint makes assumptions for Kms Driven per Annum, Annual Salary & Lease Term that are specific to partner needs.
 
+## CalculateSpecificEstimate
 
-## GET CalculateSpecificEstimate
-
-
-Dev URL: https://api-dev-portal.grs.mmsg.com.au/api-details#api=Novated-Lease-Calculator-Version-1&operation=post-calculatespecificestimate
+[GET CalculateSpecificEstimate](https://api-dev-portal.grs.mmsg.com.au/api-details#api=Novated-Lease-Calculator-Version-1&operation=get-calculatespecificestimate-nvic-nvic-vehiclevalue-vehiclevalue-kmsperannu)
 
 
 This Endpoint calculates the pricing, tax savings & various other outcomes for a Novated Lease for a given vehicle (via NVIC). Various parameters are provided to allow for maximum input of values to the calculation. This endpoint designed to be used with a calculator UI.
 
+
+# Example UI
+
+![](https://www.oly.com.au/media_16ca895305fcfcaa4d856e71fd210790f67eeef38.png?width=275&format=webply&optimize=medium)
+![](https://www.oly.com.au/media_18c530e75193a00c181c757d749af91c5c3b21eb0.png?width=275&format=webply&optimize=medium)
+![](https://www.oly.com.au/media_19db9c917b66aaec550df1e9ea36fc3681dcb1497.png?width=275&format=webply&optimize=medium)
+![](https://www.oly.com.au/media_153eaba886f08318f9b0e7c0166f866b560f9562b.png?width=275&format=webply&optimize=medium)
 
