@@ -30,7 +30,7 @@ This API utilizes Bearer Token authentication to secure access. A bearer token i
 Links will take you to our API Gateway where more detail of each endpoint is available, as well as allowing you to try and consume the API.
 
 ## Lead Capture
-[POST LeadCapture](https://api-dev-portal.grs.mmsg.com.au/api-details#api=Novated-Lease-Lead-Version-1&operation=post-leadcapture)
+[POST LeadCapture](https://api-uat-portal.grs.mmsg.com.au/api-details#api=Novated-Lease-Lead-Version-1&operation=post-leadcapture)
 
 This Endpoint is designed to capture details of parties interested in a Novated Lease for future follow up. 
 
