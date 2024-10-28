@@ -46,7 +46,7 @@ Links will take you to our API Gateway where more detail of each endpoint is ava
 
 ## CalculatePresumptiveEstimate
 
-[POST CalculatePresumptiveEstimate](https://api-dev-portal.grs.mmsg.com.au/api-details#api=Novated-Lease-Calculator-Version-1&operation=post-calculatepresumptiveestimate)
+[POST CalculatePresumptiveEstimate](https://api-uat-portal.grs.mmsg.com.au/api-details#api=Novated-Lease-Calculator-Version-1&operation=post-calculatepresumptiveestimate)
 
 This Endpoint calculates the pricing, tax savings & various other outcomes for a Novated Lease for a given vehicle value. It is a highly presumptive endpoint to enable fast throughput and simplicity of use, designed for showing pricing & savings inline next to vehicle listings.
 
@@ -54,7 +54,7 @@ The endpoint makes assumptions for Kms Driven per Annum, Annual Salary & Lease T
 
 ## CalculateSpecificEstimate
 
-[GET CalculateSpecificEstimate](https://api-dev-portal.grs.mmsg.com.au/api-details#api=Novated-Lease-Calculator-Version-1&operation=get-calculatespecificestimate-nvic-nvic-vehiclevalue-vehiclevalue-kmsperannu)
+[GET CalculateSpecificEstimate](https://api-uat-portal.grs.mmsg.com.au/api-details#api=Novated-Lease-Calculator-Version-1&operation=get-nlcalculator-calculatespecificestimate-nvic-nvic-vehiclevalue-vehicleval)
 
 
 This Endpoint calculates the pricing, tax savings & various other outcomes for a Novated Lease for a given vehicle (via NVIC). Various parameters are provided to allow for maximum input of values to the calculation. This endpoint designed to be used with a calculator UI.
