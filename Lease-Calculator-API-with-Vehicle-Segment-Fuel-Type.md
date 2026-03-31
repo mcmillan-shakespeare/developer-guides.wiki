@@ -1,0 +1,1 @@
+Lease Calculator API with Vehicle Segment Fuel Type
