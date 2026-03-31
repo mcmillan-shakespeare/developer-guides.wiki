@@ -59,6 +59,13 @@ The endpoint makes assumptions for Kms Driven per Annum, Annual Salary & Lease T
 
 This Endpoint calculates the pricing, tax savings & various other outcomes for a Novated Lease for a given vehicle (via NVIC). Various parameters are provided to allow for maximum input of values to the calculation. This endpoint designed to be used with a calculator UI.
 
+## CalculateSpecificEstimateWithVehicleSegmentAndFuel
+
+[GET CalculateSpecificEstimateWithVehicleSegmentAndFuel](https://api-dev-portal.grs.mmsg.com.au/api-details#api=Novated-Lease-Calculator-Version-1&operation=get-calculatespecificestimatewithvehiclesegmentandfuel-vehiclevalue-vehiclev)
+
+
+This Endpoint calculates the pricing, tax savings & various other outcomes for a Novated Lease for a given vehicle with vehicle segment and fuel type and not having NVIC. Various parameters are provided to allow for maximum input of values to the calculation. This endpoint designed to be used with a calculator UI.
+
 
 # Example UI
 
