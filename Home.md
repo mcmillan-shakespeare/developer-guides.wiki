@@ -10,8 +10,6 @@ This portal provides a comprehensive overview of our integration capability that
 
 [Lease Calculator API](https://github.com/mcmillan-shakespeare/developer-guides/wiki/Lease-Calculator-API)
 
-[Lease Calculator API - With Vehicle Segment & Fuel Type](https://github.com/mcmillan-shakespeare/developer-guides/wiki/Lease-Calculator-API-With-Vehicle-Segment-Fuel-Type)
-
 # Who are we?
 
 <img src="https://cms.mmsg.com.au//sites/default/files/2024-03/oly_logo_-_mms.png" width=100 height=100> &emsp; <img src="https://www.maxxia.com.au/themes/custom/maxxia/logo.svg" width=100 height=100> &emsp; <img src="https://www.remserv.com.au/themes/custom/remserv/img/remserv_logo.svg" width=100 height=100>
